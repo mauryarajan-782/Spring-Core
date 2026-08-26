@@ -14,12 +14,16 @@ public class App {
 	public static void main(String[] args) {
 		ApplicationContext ioc = new ClassPathXmlApplicationContext("application.xml");
 		EmployeeDao edao = ioc.getBean("edao", EmployeeDao.class);
-		Employee emp1 = new Employee(16, "Anurag Singh","Male", 99000);
+		Employee emp1 = new Employee(3, "Viraj Anand","Male", 9000);
+		Employee emp2 = new Employee(4, "Varun Singh","Male", 99000);
+		Employee emp3 = new Employee(5, "Ashish Singh","Male", 99000);
 //		edao.saveEmployee(emp1);
+//		edao.saveEmployee(emp2);
+//		edao.saveEmployee(emp3);
 		
 //		edao.updateEmployee(emp1);
 		
-//		edao.deleteEmployee(16);
+		edao.deleteEmployee(5);
 
 		
 		List<Employee> allEmp = edao.getAllEmp();
