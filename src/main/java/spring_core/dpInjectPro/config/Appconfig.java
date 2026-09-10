@@ -15,7 +15,7 @@ public class Appconfig {
 		DriverManagerDataSource driverManagerDataSource = new DriverManagerDataSource();
 		driverManagerDataSource.setUrl("jdbc:mysql://localhost:3306/java17");
 		driverManagerDataSource.setUsername("root");
-		driverManagerDataSource.setPassword("root");
+		driverManagerDataSource.setPassword("Maurya");
 		driverManagerDataSource.setDriverClassName("com.mysql.cj.jdbc.Driver");
 		return driverManagerDataSource;
 	}
